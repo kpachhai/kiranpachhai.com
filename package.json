@@ -50,6 +50,7 @@
     "basic-ftp": "6.2.6",
     "linkinator": {
       "glob": "14.0.7"
-    }
+    },
+    "css-what": "^8.1.0"
   }
 }
