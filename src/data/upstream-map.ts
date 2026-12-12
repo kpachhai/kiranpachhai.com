@@ -81,7 +81,6 @@ export const UPSTREAM_MAP: Record<string, MapEntry> = {
     links: [{ href: `${GH}/ava-labs/hypersdk/discussions`, note: 'design discussions' }],
   },
   'MetaMask/snaps': { domainId: 'wallets', label: 'Snaps platform' },
-  'elastos/Elastos.Developer.Website': { domainId: 'explainers', label: 'Developer documentation pages' },
   'Nuklai/nuklai-js-sdk': { domainId: 'chains', label: 'An L1 SDK (2024)' },
   'Nuklai/nuklai-wallet': { domainId: 'chains', label: 'An L1 wallet (2024)' },
   'oliver006/redis_exporter': {

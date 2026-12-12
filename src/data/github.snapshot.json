@@ -152,18 +152,6 @@
       "domainId": "wallets"
     },
     {
-      "label": "Developer documentation pages",
-      "href": "https://github.com/elastos/Elastos.Developer.Website",
-      "status": "merged",
-      "domainId": "explainers"
-    },
-    {
-      "label": "Developer documentation pages",
-      "href": "https://github.com/elastos/Elastos.Developer.Website",
-      "status": "commits",
-      "domainId": "explainers"
-    },
-    {
       "label": "An L1 SDK (2024)",
       "href": "https://github.com/Nuklai/nuklai-js-sdk",
       "status": "review",
